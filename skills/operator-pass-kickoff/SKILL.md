@@ -2,8 +2,7 @@
 name: operator-pass-kickoff
 description: Router for the Operator Pass API skill pack. Checks state (key set and valid, brand-config present, quota left, recent calls) and picks the next step. Use when the pack is invoked with no clear task, or the user asks for Operator Pass status or where to start. Not for first-time setup when brand-config.json or SOUL.md is missing (use operator-pass-onboarding), listing tools (use operator-pass-list), or running a named tool (use operator-pass-call).
 user-invocable: false
-allowed-tools: Read Bash
-  - Grep
+allowed-tools: Read Bash Grep
 license: MIT
 
 ---
@@ -78,7 +77,7 @@ Recent tool usage:
   cold-email-linter      6 calls (Wed batch)
   competitive-teardown   4 calls (Mon prospect research)
   evp-generator          2 calls
-  geo-visibility         2 calls
+  geo-visibility-audit   2 calls
 
 Recommended next:
 - Continue your batch: `/operator-pass call cold-email-linter`
