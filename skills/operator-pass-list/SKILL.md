@@ -64,7 +64,7 @@ description + a "see schema with `--detail`" hint.
 - **`buyer-journey-mapper`** — ICP+pains → 5-stage Schwartz
 
 ## Demand + content
-- **`geo-visibility`** — URL → AI-visibility 5-dim score
+- **`geo-visibility-audit`** — URL → AI-visibility 5-dim score
 - **`competitive-teardown`** — URL → 6-bullet teardown
 - **`paid-media-teardown`** — 5-lever ad creative teardown
 - **`ad-creative-scorer`** — JMC creative framework score

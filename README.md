@@ -76,7 +76,7 @@ AGENTS.md           ← Never call anonymously, never fabricate results, never r
 
 ```bash
 /plugin marketplace add JMC-Go-to-market/claude-operator-pass
-/plugin install operator-pass
+/plugin install operator-pass-api
 ```
 
 ### Member MCP connection
@@ -166,7 +166,7 @@ groups its tools into categories, for example:
 - `offer-lever-scorer` — 5-lever offer score
 
 ### Demand
-- `geo-visibility` — URL → AI-visibility 5-dim score
+- `geo-visibility-audit` — URL → AI-visibility 5-dim score
 - `competitive-teardown` — URL → 6-bullet teardown
 - `paid-media-teardown` — 5-lever ad teardown
 - `ad-creative-scorer` — JMC creative framework score

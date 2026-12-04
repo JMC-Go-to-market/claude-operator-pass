@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+- Plugin name is `operator-pass-api` so it does not collide with the member plugin `operator-pass`.
+- Kickoff YAML `allowed-tools` is `Read Bash Grep`.
+- Catalog copy includes `geo-visibility-audit` and `pipeline-calculator`.
+- Wiki tools are described as the published customer wiki pack (no internal wiki names).
+- Install line is `/plugin install operator-pass-api`.
+
 - Wire the plugin's member MCP using the Pass key environment variable.
 - Replace REST discovery routes with authenticated MCP catalog/schema lookup and a first-call check; discovery reads JSON and SSE responses.
 - Add member Atlas guidance and summary-first presentation that preserves server envelope fields.
