@@ -79,7 +79,7 @@ structured JSON (not LLM-narrated prose).
 
 | Tool slug | What it does |
 |---|---|
-| `geo-visibility` | URL → 5-dim AI-visibility score + ranked fixes |
+| `geo-visibility-audit` | URL → 5-dim AI-visibility score + ranked fixes |
 | `competitive-teardown` | URL → 6-bullet positioning teardown |
 | `paid-media-teardown` | 5-lever ad creative teardown |
 | `ad-creative-scorer` | Score against the JMC creative framework |
@@ -100,6 +100,16 @@ structured JSON (not LLM-narrated prose).
 |---|---|
 | `data-atlas-search` | Find data sources by text, tag or category. Returns a short list of slugs |
 | `data-atlas-dossier` | The full dossier for one source: coverage, who it fits, pricing reality, what it pairs with, compliance, citations |
+
+### Customer wiki (published pack)
+
+These tools read the **published customer wiki pack** (entity / topic / method
+pages). They do not read an internal research wiki.
+
+| Tool slug | What it does |
+|---|---|
+| `wiki-search` | Rank customer-wiki pages for a query; then `wiki-page` on a slug |
+| `wiki-page` | One published wiki entry |
 
 (Full catalog + per-tool input schema at runtime via `/operator-pass list`.)
 
@@ -128,9 +138,9 @@ Detect intent from the user's request:
 | "Critique this LinkedIn post" | `linkedin-post-critic` |
 | "Generate an EVP" | `evp-generator` |
 | "Build an EVP brief" | `evp-brief-generator` |
-| "GEO audit on <URL>" | `geo-visibility` |
+| "GEO audit on <URL>" | `geo-visibility-audit` |
 | "Competitive teardown of <URL>" | `competitive-teardown` |
-| "Run the pipeline math" | `blended-gtm-dashboard` |
+| "Run the pipeline math" | `pipeline-calculator` |
 | "Score this ad creative" | `ad-creative-scorer` |
 | "Which data source covers <need>?" | `data-atlas-search`, then `data-atlas-dossier` |
 | "Tell me about <data source>" | `data-atlas-dossier` |

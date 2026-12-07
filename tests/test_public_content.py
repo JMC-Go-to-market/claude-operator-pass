@@ -4,6 +4,7 @@ their issues or pull requests, internal servers or internal rollout notes.
 
 .github/ holds files synced from the org template; they are out of scope here."""
 
+import json
 import re
 import subprocess
 import unittest
@@ -45,6 +46,15 @@ class PublicContent(unittest.TestCase):
                     line = text.count("\n", 0, m.start()) + 1
                     hits.append(f"{rel}:{line} {name}: {m.group(0)!r}")
         self.assertEqual(hits, [], "\n" + "\n".join(hits))
+
+    def test_plugin_is_operator_pass_api_and_customer_wiki(self):
+        plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
+        self.assertEqual(plugin["name"], "operator-pass-api")
+        skill = (ROOT / "operator-pass" / "SKILL.md").read_text()
+        self.assertIn("published customer wiki pack", skill)
+        self.assertIn("`wiki-search`", skill)
+        self.assertIn("`wiki-page`", skill)
+        self.assertIn("/plugin install operator-pass-api", (ROOT / "README.md").read_text())
 
 
 if __name__ == "__main__":
