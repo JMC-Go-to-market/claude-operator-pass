@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.3] — 2026-12-06
+
 - Plugin name is `operator-pass-api` so it does not collide with the member plugin `operator-pass`.
 - Kickoff YAML `allowed-tools` is `Read Bash Grep`.
 - Catalog copy includes `geo-visibility-audit` and `pipeline-calculator`.
